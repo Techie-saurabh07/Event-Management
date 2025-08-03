@@ -1,0 +1,58 @@
+.pagination-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.pagination-buttons .btn {
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  /* border-radius: 50px; */
+  background-color: #f1f3f5;
+  color: #343a40;
+  border: none;
+  transition: all 0.20s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.pagination-buttons .btn:hover {
+  background-color: #70b75e;
+  color: #fff;
+  transform: scale(1.10);
+}
+
+.pagination-buttons .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #dee2e6;
+  color: #6c757d;
+}
+
+.pagination-buttons .btn.active {
+  background-color: rgb(125, 193, 105);
+  color: white;
+}
+
+
+.dropdown-event-options
+{
+  margin-top: -15px;
+}
+
+/* Row Hover Effect */
+.table tbody tr:hover {
+  background-color: #f5f9ff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.table th
+{
+  background-color: rgb(125, 193, 105);
+  color: white;
+}
+
+

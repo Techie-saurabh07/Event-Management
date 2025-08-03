@@ -1,0 +1,185 @@
+/* Base Styles Already Added */
+
+/* ===========================
+   Responsive Styles
+   =========================== */
+
+/* For small devices (Mobile: width < 576px) */
+@media (max-width: 575.98px) {
+  /* Sidebar becomes hidden */
+  .sidebar {
+    display: none;
+  }
+  .sidebar.collapsed {
+    position: fixed;
+    width: 60px !important;
+    left: 0px;
+    top: 0;
+    height: 100%;
+    z-index: 1050;
+    transition: all 0.3s ease;
+    display: block;
+    padding: 0px !important;
+  }
+  .content {
+    width: calc(100% - 120px);
+  }
+  .content.expanded {
+    margin-left: 60px;
+  }
+  .sidebar.show {
+    left: 0;
+  }
+
+  .content h1 {
+    font-size: 20px;
+  }
+  .content h5 {
+    font-size: 18px;
+  }
+  p {
+    font-size: 14px;
+  }
+  label {
+    font-size: 14px;
+  }
+  input,
+  select {
+    font-size: 14px;
+  }
+  /* Content takes full width */
+  .content {
+    width: 100% !important;
+  }
+
+  /* Navbar adjustments */
+  .navbar {
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+  }
+  .navbar form.search-box {
+    width: 100% !important;
+  }
+
+  .navbar-nav {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    height: auto;
+    padding: 8px;
+  }
+
+  /* Cards stack vertically */
+
+  /* Quick actions */
+  .quick-action a {
+    text-align: center;
+  }
+  .navbar .navbar-nav .dropdown-menu {
+    position: absolute;
+    padding: 0px;
+    margin-right: -90px;
+  }
+  .navbar .navbar-nav .dropdown-menu .dropdown-item {
+    font-size: 11px;
+  }
+  .sidebar.collapsed h6 {
+    display: none;
+  }
+  .sidebar .logo h4 {
+    display: none;
+  }
+  .sidebar.collapsed .nav a,
+  .sidebar.collapsed .nav div {
+    padding: 10px 0px;
+  }
+  .logo.d-flex {
+    display: block !important;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 10px !important;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+  }
+  .bg-light .d-flex.justify-content-between.align-items-center {
+    display: block !important;
+  }
+  .card.p-3 {
+    padding: 5px !important;
+  }
+  .navbar .navbar-nav .dropdown-menu {
+    width: 16rem !important;
+  }
+  .navbar .navbar-nav .dropdown-item .text-truncate {
+    max-width: 10.375rem;
+  }
+  .sidebar .logo img {
+    width: 20px;
+    height: 20px;
+    margin: 0 auto;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  .sidebar.collapsed .nav {
+    text-align: center;
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+  .sidebar.collapsed .nav a i {
+    margin-right: 0px !important;
+  }
+}
+
+/* For medium devices (Tablets: width 576px - 767px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* Sidebar collapses */
+  .sidebar.collapsed {
+    width: 200px;
+  }
+
+  .content {
+    width: calc(100% - 200px);
+  }
+  /* Cards: 2 per row */
+}
+
+/* For large devices (Small laptops: width 768px - 991px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .sidebar {
+    width: 240px;
+  }
+
+  .content {
+    width: calc(100% - 240px);
+  }
+
+  .navbar form.search-box {
+    width: 60%;
+  }
+
+  /* Cards: 2 per row */
+
+  .content h1 {
+    font-size: 22px;
+  }
+  .sidebar h4 {
+    font-size: 20px;
+  }
+}
+
+/* For extra large devices (Desktops >1200px) */
+@media (min-width: 1200px) {
+  /* Sidebar full */
+  .sidebar {
+    width: 300px;
+  }
+
+  .content {
+    width: calc(100% - 300px);
+  }
+}

@@ -1,0 +1,110 @@
+/* ✅ Wrapper for full height with scroll */
+.register-page-wrapper {
+  min-height: 100%;
+  height: auto;
+  background: white;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -60px;
+}
+
+/* Centers the form */
+.register-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form box styling */
+.register-box {
+  width: 100%;
+  max-width: 350px;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
+}
+
+.register-box:hover {
+  transform: scale(1.01);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.register-box h2 {
+  font-weight: 600;
+  color: #1e40af;
+  font-size: 22px;
+}
+
+.form-label {
+  font-weight: 500;
+  color: #374151;
+  font-size: 14px;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: 1.5px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+.btn-success {
+  background-color: #10b981;
+  border: none;
+  padding: 10px 0;
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #059669;
+}
+
+.password-toggle-icon {
+  user-select: none;
+  position: absolute;
+  top: 70%;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #6c757d;
+}
+
+p a {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 400px) {
+  .register-box {
+    padding: 20px;
+    max-width: 280px;
+  }
+}
+
+/* ✅ Stretch everything */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  height: auto;
+  width: 100%;
+}
